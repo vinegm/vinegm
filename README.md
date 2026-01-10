@@ -12,7 +12,7 @@ vine@archlinux: ~ % : whoami
 vinegm@github
 ------------------------------------
 nationality  • brazilian
-uptime       • 21 years
+uptime       • 22 years
 hobbies      • gaming, coding, songs
 
 langs        • python, javascript,
