@@ -30,7 +30,8 @@ learning     • cybersec, networking
 
 <div align="center">
   
-  [![Linkedin Badge](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinicius-mohr)
-  [![Portfolio Badge](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=dev&logoColor=white)](https://vinegm.dev)
+  [![Linkedin Badge](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge)](https://www.linkedin.com/in/vinicius-mohr)
+  [![Portfolio Badge](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge)](https://vinegm.dev)
+  [![Email Badge](https://img.shields.io/badge/Email-D14836?style=for-the-badge)](mailto:viniciusgmohr@gmail.com)
 
 </div>
